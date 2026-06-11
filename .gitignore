@@ -90,3 +90,7 @@ Thumbs.db
 .history
 .svn/
 migrate_working_dir/
+**/.codex_tmp/
+**/.dart_tool_appdata/
+**/*.txt
+!**/README.md
